@@ -1,12 +1,18 @@
-MemoLab local AI diagnostic update
+MemoLab — New Year Update (complete repository files)
 
-1. Open https://github.com/rafavagyan2014-a11y/MemoLab/upload/main
-2. Upload memo-plus.js from this folder (replace the same file).
-3. Commit changes. Render will redeploy automatically if connected.
-4. Open https://memolab.onrender.com/?view=ai and refresh Ctrl+F5.
-5. Press the new button "Ստուգել ԱԲ-ի հասանելիությունը".
-6. If WebGPU adapter is ready, press "Միացնել իրական ԱԲ-ն". The model downloads locally on the first run.
+Included:
+- index.html — Armenian
+- ru.html — Russian
+- en.html — English
+- server.js — online multiplayer server
+- package.json — Node.js settings
+- memo-plus.js — AI diagnostic / Pro client functionality
 
-Costs: no paid API. WebGPU compatible device necessary; Qwen2.5 0.5B approx 945 MB VRAM.
-Privacy: local inference; external CDN and model files download on first load.
-The script cannot make every PC or phone support local AI.
+Upload these six files directly to the ROOT of the GitHub MemoLab repository and commit.
+Do not upload the ZIP file itself. Keep existing .gitignore and any existing other files.
+
+Holiday changes: Tree illustration replaces the home page flower, header icon becomes a Christmas tree, decorative holiday fairy lights and gentle sparkles appear on the homepage in all three languages.
+
+This package does NOT implement the requested ability for admin to manually grant or revoke Pro. That is a separate server feature that requires additional work.
+
+The server is deployed by Render when the new GitHub commit is detected. Free instance data is not guaranteed to persist after redeploy/restart.
